@@ -1,0 +1,42 @@
+{
+  "name": "snapwords",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node tests/e2e.mjs && node tests/lunch.mjs && node tests/extra.mjs && node tests/speech.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:extra": "node tests/extra.mjs",
+    "screenshots": "node tests/screenshots.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "test:lunch": "node tests/lunch.mjs",
+    "test:speech": "node tests/speech.mjs",
+    "build:share": "tsc --noEmit && vite build --mode share",
+    "share": "node scripts/share.mjs",
+    "build:deploy": "tsc --noEmit && vite build --mode deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@huggingface/transformers": "^4.3.2",
+    "idb": "^8.0.3",
+    "lucide-react": "^0.545.0",
+    "onnxruntime-web": "1.31.0-dev.20260914-8d85527a0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "playwright-core": "^1.56.1",
+    "sharp": "^0.34.4",
+    "tunnelmole": "^2.4.4",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.5"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SnapWords · 拍照学英语",
+  "short_name": "SnapWords",
+  "description": "拍下身边的东西，在照片上直接记住英文单词。不用背单词表，看见什么就学什么。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#082A20",
+  "theme_color": "#0B382C",
+  "categories": ["education", "photo"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "拍照学英语",
+      "short_name": "拍照",
+      "description": "拍下身边的东西，马上认识它",
+      "url": "/#/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "今日复习",
+      "short_name": "复习",
+      "description": "查看今天该复习的单词",
+      "url": "/#/review",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

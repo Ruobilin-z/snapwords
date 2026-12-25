@@ -1,0 +1,6 @@
+[build]
+  command = "npm run build:deploy"
+  publish = "dist-deploy"
+
+[build.environment]
+  NODE_VERSION = "22"
